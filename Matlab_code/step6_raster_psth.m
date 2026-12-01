@@ -12,7 +12,7 @@ end
 if nargin < 2 || isempty(pcaFolder)
     pcaFolder = uigetdir(dataDir, 'Select local_PCA_* results folder');
     if isequal(pcaFolder, 0), return; end
-en
+end
 
 %% 1. Load stimulus definitions & trial order from stimuli.m
 addpath(dataDir);
